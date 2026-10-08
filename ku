@@ -256,8 +256,7 @@ end
 
 local S={fly=false,noclip=false,infJump=false,bhop=false,wallClimb=false,clickTP=false,flySpeed=50,hitbox=false,hitboxSize=20,autoHit=false,killAura=false,antihit=false,fastAttack=false,kaRange=50,ahRange=30,esp=false,espName=true,espDist=false,aimbot=false,aimTeam=true,aimFOV=200,aimSmooth=0.3,invisible=false,antiStrong=false,antiFling=false,antiVoid=false,antiAFK=false,antiFreeze=false,antiReset=false,god=false,autoRejoin=false}
 local origL={b=LT.Brightness,a=LT.Ambient,o=LT.OutdoorAmbient,f=LT.FogEnd,s=LT.GlobalShadows}
-print("[YY] PASTE 1/4 done — chạy tiếp PASTE 2/4")
-print("[YY] 2/4 Features...")
+print("[YY] PASTE 1/4 done — chạy tiếp PASTE 2/4")print("[YY] 2/4 Features...")
 
 -- FLY / NOCLIP / GOD
 local flyBV,flyBG,flyConn
@@ -517,8 +516,7 @@ if _G.YY_AntiFireBody then for _,v in pairs(char:GetDescendants())do if v:IsA("F
 if _G.YY_AntiCam then if workspace.CurrentCamera.CameraSubject~=hum then workspace.CurrentCamera.CameraSubject=hum end end
 end end)
 
-print("[YY] PASTE 2/4 done — chạy tiếp PASTE 3/4")
-print("[YY] 3/4 Misc + Macro + Fun + Shader + Shop + Settings...")
+print("[YY] PASTE 2/4 done — chạy tiếp PASTE 3/4")print("[YY] 3/4 Misc + Macro + Fun + Shader + Shop + Settings...")
 
 -- ═══ MISC ═══
 mkBtn(CnMisc,1,"Rejoin Server",function()pcall(function()TS:Teleport(game.PlaceId,L)end)end)
@@ -752,8 +750,7 @@ mkTab("🛒","Shop",12,CnShop)
 mkTab("⚙","Cài đặt",13,CnSet)
 tabs[1].BackgroundTransparency=0.4 tabs[1].BackgroundColor3=Color3.fromRGB(80,80,90)bdrs[tabs[1]].Transparency=0 tabs.active=tabs[1]
 
-print("[YY] PASTE 3/4 done — chạy tiếp PASTE 4/4")
-print("[YY] 4/4 Open menu + Ball drag + Finish...")
+print("[YY] PASTE 3/4 done — chạy tiếp PASTE 4/4")print("[YY] 4/4 Open menu + Ball drag + Finish...")
 
 -- ═══ OPEN MENU ANIMATION ═══
 local op=false
